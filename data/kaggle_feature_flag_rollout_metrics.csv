@@ -1,0 +1,9 @@
+flag_key,feature_name,rollout_percentage,target_cohort,state,p99_latency_ms,error_rate_pct,guardrail_status,conversion_lift_pct,total_evaluations_24h
+checkout_v3_one_click,One-Click Express Checkout Flow,25,Beta_VIP,CANARY_ACTIVE,145,0.02,HEALTHY,+7.4,1420000
+ai_smart_search_rerank,AI Neural Search Query Reranker,10,US_East_Tenants,CANARY_ACTIVE,310,0.48,WARNING,+12.1,890000
+instant_payout_stripe,Stripe Direct Instant Payouts,50,All_Users,GA_HEALTHY,88,0.01,HEALTHY,+5.2,2100000
+realtime_collaborative_cursor,Websocket Realtime Multiplayer Cursors,15,Internal_Employees,KILLSWITCH_TRIPPED,940,3.85,BREACHED_CRITICAL,-14.2,420000
+dynamic_pricing_experiment,Algorithmic High-Demand Surge Surcharges,0,None,SCHEDULED,0,0.00,HEALTHY,0.0,0
+modern_dashboard_redesign,NextGen Analytics Dashboard UI,100,All_Users,GA_HEALTHY,64,0.00,HEALTHY,+8.9,3500000
+fraud_radar_v2,Enhanced ML Device Fingerprint Fraud Shield,75,High_Risk_Countries,GA_HEALTHY,112,0.03,HEALTHY,-18.5,1890000
+social_login_passkeys,FIDO2 Biometric WebAuthn Passkey Login,30,Early_Adopters,CANARY_ACTIVE,75,0.01,HEALTHY,+9.6,980000
