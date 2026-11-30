@@ -1,6 +1,7 @@
 {
   "name": "feature-flag-backend",
   "version": "1.0.0",
+  "type": "module",
   "description": "Dynamic Feature Flagging & Guardrail Engine API",
   "main": "src/server.js",
   "scripts": {
